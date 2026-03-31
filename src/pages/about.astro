@@ -1,0 +1,110 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="About">
+  
+  <!-- Hero -->
+  <section class="min-h-screen flex items-center pt-24">
+    <div class="container mx-auto px-6">
+      <div class="max-w-4xl mx-auto text-center">
+        <h1 class="text-5xl md:text-7xl font-black mb-8 bg-gradient-to-r from-white via-white to-accent-400 bg-clip-text text-transparent">
+          About Lumina AI
+        </h1>
+        <p class="text-2xl text-white/80 mb-16 max-w-2xl mx-auto leading-relaxed">
+          Building Botswana's digital infrastructure for the next decade.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission -->
+  <section class="py-32 bg-gradient-to-b from-primary-900/50 to-black">
+    <div class="container mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-24 items-center">
+        <div class="service-image lg:order-2 relative h-96 rounded-3xl bg-gradient-to-br from-accent-400/10 to-accent-500/10 backdrop-blur-xl border border-white/10">
+          <div class="absolute inset-0 bg-gradient-to-r from-accent-400/20 to-transparent rounded-3xl"></div>
+          <div class="absolute -top-12 -right-12 w-72 h-72 bg-accent-400/5 rounded-full blur-3xl animate-pulse"></div>
+        </div>
+        <div class="lg:order-1">
+          <span class="inline-block px-6 py-2 bg-accent-400/20 rounded-full text-accent-400 text-sm font-medium uppercase tracking-wider mb-8">
+            Our Mission
+          </span>
+        <h2 class="text-4xl md:text-5xl font-black mb-8">Digital Empowerment for Botswana | Made by Rida Khan</h2>
+
+          <p class="text-xl text-white/80 mb-12 leading-relaxed">
+            We're building the digital infrastructure for Botswana's next decade of growth. From Gaborone startups to national enterprises, we create technology that scales with Africa.
+          </p>
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="glass-card p-8">
+              <h3 class="text-2xl font-black mb-4 text-accent-400">Local Expertise</h3>
+              <p class="text-white/70">Botswana-focused compliance and market understanding.</p>
+            </div>
+            <div class="glass-card p-8">
+              <h3 class="text-2xl font-black mb-4 text-accent-400">Global Standards</h3>
+              <p class="text-white/70">Enterprise-grade tech used by Fortune 500 companies.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team / Process -->
+  <section class="py-32">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-24">
+        <span class="inline-block px-6 py-2 bg-accent-400/20 rounded-full text-accent-400 text-sm font-medium uppercase tracking-wider mb-8">
+          How We Work
+        </span>
+        <h2 class="text-4xl md:text-5xl font-black mb-6">Proven Process</h2>
+        <p class="text-xl text-white/70 max-w-2xl mx-auto">
+          From audit to deployment, every step optimized for Botswana businesses.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div class="text-center group hover:-translate-y-4 transition-all duration-500">
+          <div class="w-24 h-24 bg-gradient-to-r from-accent-400 to-accent-500 rounded-3xl flex items-center justify-center mx-auto mb-8 group-hover:scale-110 transition-all duration-300">
+            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-black mb-4">Audit</h3>
+          <p class="text-white/70 mb-6">Comprehensive digital assessment & roadmap.</p>
+          <div class="h-1 w-0 bg-accent-400 mx-auto group-hover:w-full transition-all duration-300 rounded-full"></div>
+        </div>
+
+        <div class="text-center group hover:-translate-y-4 transition-all duration-500">
+          <div class="w-24 h-24 bg-gradient-to-r from-accent-400 to-accent-500 rounded-3xl flex items-center justify-center mx-auto mb-8 group-hover:scale-110 transition-all duration-300">
+            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-black mb-4">Build</h3>
+          <p class="text-white/70 mb-6">Production-grade development & testing.</p>
+          <div class="h-1 w-0 bg-accent-400 mx-auto group-hover:w-full transition-all duration-300 rounded-full"></div>
+        </div>
+
+        <div class="text-center group hover:-translate-y-4 transition-all duration-500">
+          <div class="w-24 h-24 bg-gradient-to-r from-accent-400 to-accent-500 rounded-3xl flex items-center justify-center mx-auto mb-8 group-hover:scale-110 transition-all duration-300">
+            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-black mb-4">Deploy</h3>
+          <p class="text-white/70 mb-6">Global CDN, monitoring & ongoing support.</p>
+          <div class="h-1 w-0 bg-accent-400 mx-auto group-hover:w-full transition-all duration-300 rounded-full"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</Layout>
+
+<style>
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl hover:border-accent-400/50 hover:bg-white/10 transition-all duration-300;
+  }
+</style>
+

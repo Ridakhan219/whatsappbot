@@ -1,0 +1,86 @@
+---
+---
+
+<nav class="glass-nav fixed top-0 z-50 w-full backdrop-blur-xl backdrop-brightness-75 transition-all duration-300 border-b border-white/10">
+  <div class="container mx-auto px-6 py-4">
+    <div class="flex items-center justify-between">
+      
+      <!-- Logo -->
+      <a href="/" class="text-2xl font-bold bg-gradient-to-r from-accent-400 to-white bg-clip-text text-transparent">
+        Lumina AI | Made by Rida Khan
+        <span class="text-sm font-normal text-white/80">Gaborone</span>
+      </a>
+
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex items-center space-x-8">
+        <a href="/" class="nav-link hover:text-accent-400 transition-colors duration-300 relative group">
+          Home
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-accent-400 group-hover:w-full transition-all duration-300"></span>
+        </a>
+        <a href="/services" class="nav-link hover:text-accent-400 transition-colors duration-300 relative group">
+          Services
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-accent-400 group-hover:w-full transition-all duration-300"></span>
+        </a>
+        <a href="/about" class="nav-link hover:text-accent-400 transition-colors duration-300 relative group">
+          About
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-accent-400 group-hover:w-full transition-all duration-300"></span>
+        </a>
+        <a href="/case-studies" class="nav-link hover:text-accent-400 transition-colors duration-300 relative group">
+          Case Studies
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-accent-400 group-hover:w-full transition-all duration-300"></span>
+        </a>
+        <a href="/contact" class="nav-link hover:text-accent-400 transition-colors duration-300 relative group">
+          Contact
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-accent-400 group-hover:w-full transition-all duration-300"></span>
+        </a>
+      </div>
+
+      <!-- Mobile menu button -->
+      <div class="md:hidden">
+        <button id="mobile-menu-btn" class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden hidden mt-4 space-y-4 pb-8">
+      <a href="/" class="block py-2 hover:text-accent-400 transition-colors">Home</a>
+      <a href="/services" class="block py-2 hover:text-accent-400 transition-colors">Services</a>
+      <a href="/about" class="block py-2 hover:text-accent-400 transition-colors">About</a>
+      <a href="/case-studies" class="block py-2 hover:text-accent-400 transition-colors">Case Studies</a>
+      <a href="/contact" class="block py-2 hover:text-accent-400 transition-colors">Contact</a>
+      <p class="text-xs text-white/50 pt-4 border-t border-white/10 mt-4">Made by Rida Khan</p>
+    </div>
+  </div>
+</nav>
+
+
+<style>
+  .glass-nav {
+    @apply shadow-xl;
+  }
+  
+  .hamburger span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: white;
+    margin: 5px 0;
+    transition: 0.3s;
+  }
+</style>
+
+<script>
+  const btn = document.getElementById('mobile-menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  
+  btn?.addEventListener('click', () => {
+    menu?.classList.toggle('hidden');
+    btn.classList.toggle('active');
+  });
+</script>
+
